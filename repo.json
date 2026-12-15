@@ -20,5 +20,5 @@
   "keyType": "bundle-name",
   "urlTemplate": "https://untitled-world.github.io/untitled-movie/{path}",
   "deliveryBaseUrl": "https://untitled-world.github.io/untitled-movie/",
-  "status": "planned"
+  "status": "ready"
 }
