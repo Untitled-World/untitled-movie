@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-movie",
+  "kind": "movie",
+  "mode": "index-only",
+  "childManaged": true,
+  "splitRule": {
+    "type": "sub-area"
+  },
+  "children": [
+    "untitled-movie-300-399",
+    "untitled-movie-400-499",
+    "untitled-movie-500-599",
+    "untitled-movie-600-699",
+    "untitled-movie-700-799",
+    "untitled-movie-800-899",
+    "untitled-movie-900-999",
+    "untitled-movie-4000-4099"
+  ],
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-movie/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-movie/",
+  "status": "planned"
+}
